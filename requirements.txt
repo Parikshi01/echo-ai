@@ -1,0 +1,10 @@
+streamlit
+sentence-transformers
+chromadb
+groq
+elevenlabs
+requests
+pillow
+wikipedia-api
+pandas
+numpy
